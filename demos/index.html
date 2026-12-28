@@ -99,7 +99,20 @@
 <section class="section">
   <div class="container">
     <div class="prose">
-      <h2 id="usgs-waterservices-migration-with-proof">USGS WaterServices migration, with proof</h2>
+      <h2 id="county-trends">County Trends</h2>
+<p>Analysts and program staff need county labor market data from three federal sources in one place. This demo has one accessible page for each county in Virginia, Maryland and the District of Columbia. Each page shows the unemployment rate, the labor force, the largest industries and the population.</p>
+<ul>
+<li><strong>Live demo:</strong> <a href="https://quantdt.github.io/county-trends/">quantdt.github.io/county-trends</a></li>
+<li><strong>Source code:</strong> <a href="https://github.com/quantdt/county-trends">github.com/quantdt/county-trends</a> (public, Apache License 2.0)</li>
+<li><strong>NAICS codes:</strong> 541511, 541512</li>
+<li><strong>PSC codes:</strong> DA01, DD01</li>
+<li><strong>Results:</strong> 158 county pages from three federal sources. A monthly job refreshes the data, and no page calls a federal API. Each chart has a data table with the exact values. The charts show the gap in the BLS data for October 2025, with a note that gives the reason.</li>
+<li><strong>Standards:</strong> USWDS 3.13 (21st Century IDEA), and a software bill of materials (SBOM). Each build does automatic accessibility checks (WCAG 2 AA) with axe and HTML_CodeSniffer. The demo has a set of federal documents: a data dictionary, a runbook, a quality control plan, a transition-out plan and a vulnerability disclosure policy. The documents use ASD-STE100 Simplified Technical English.</li>
+<li><strong>Data:</strong> BLS Local Area Unemployment Statistics (LAUS), the BLS Quarterly Census of Employment and Wages (QCEW), and the Census Bureau American Community Survey 5-Year.</li>
+<li><strong>Technology:</strong> Python, Flask, PostgreSQL, Frozen-Flask, hand-written SVG charts, USWDS, GitHub Actions and GitHub Pages.</li>
+</ul>
+<p>Built by Quantitative Data Technologies (QDT) with public BLS and Census Bureau data. Not affiliated with or endorsed by the U.S. Bureau of Labor Statistics or the U.S. Census Bureau.</p>
+<h2 id="usgs-waterservices-migration-with-proof">USGS WaterServices migration, with proof</h2>
 <p>USGS stops the WaterServices APIs on February 22, 2027. This demo moves typical scripts to the new USGS Water Data APIs, and it proves that the results stay the same.</p>
 <ul>
 <li><strong>Live demo:</strong> <a href="https://quantdt.github.io/usgs-waterservice/">quantdt.github.io/usgs-waterservice</a></li>
