@@ -127,6 +127,7 @@
       </li>
       <li class="demo-item">
         <article class="demo-card" id="usgs-waterservices-migration-with-proof" aria-labelledby="usgs-waterservices-migration-with-proof-title">
+          <div class="demo-shot"><img src="/img/demos/usgs-waterservice.webp" srcset="/img/demos/usgs-waterservice.webp 1x, /img/demos/usgs-waterservice@2x.webp 2x" width="1366" height="860" alt="The Results page of the USGS WaterServices migration demo. Its table shows 10,959 daily values and 17,264 15-minute values from the old service, and each value is identical in the new API." loading="lazy" decoding="async"></div>
           <h2 id="usgs-waterservices-migration-with-proof-title">USGS WaterServices migration, with proof</h2>
           <p class="demo-summary">USGS stops the WaterServices APIs on February 22, 2027. This demo moves typical scripts to the new USGS Water Data APIs, and it proves that the results stay the same.</p>
           <dl class="cap-codes">
@@ -137,9 +138,10 @@
           <details class="demo-details">
             <summary><span class="when-closed">View details</span><span class="when-open">Hide details</span><span class="visually-hidden"> for USGS WaterServices migration, with proof</span><svg class="chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary>
             <div class="demo-details-body">
+              <p>The site shows the old and new scripts, the saved responses of the two services and a comparison of the outputs.</p>
               <dl class="demo-facts">
-                <div><dt>Results</dt><dd>Each of the 28,223 saved values from the old service has an identical value in the new API. Each of the 24 differences in the script outputs has a written explanation.</dd></div>
-                <div><dt>Standards</dt><dd>A DCAT-US 3.0 metadata record and a software bill of materials (SBOM). The documents use ASD-STE100 Simplified Technical English, and a check examines their accessibility (WCAG 2 AA) before each publication.</dd></div>
+                <div><dt>Results</dt><dd>Each of the 28,223 saved values from the old service has an identical value in the new API. Each of the 24 differences in the script outputs has a written explanation. A weekly job compares the two services again.</dd></div>
+                <div><dt>Standards</dt><dd>A DCAT-US 3.0 metadata record and a software bill of materials (SBOM). Each build does automatic accessibility checks (WCAG 2 AA) with axe and HTML_CodeSniffer. The demo has a migration runbook, a deployment guide and a security policy. The documents use ASD-STE100 Simplified Technical English.</dd></div>
                 <div><dt>Data</dt><dd>USGS WaterServices and the USGS Water Data APIs, for three stream gages in Virginia.</dd></div>
                 <div><dt>Technology</dt><dd>Python, pandas, pytest, Docker, GitHub Actions and GitHub Pages.</dd></div>
               </dl>
