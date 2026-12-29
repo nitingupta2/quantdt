@@ -179,6 +179,46 @@
         </article>
       </li>
       <li class="demo-item">
+        <article class="demo-card" id="county-income-estimates" aria-labelledby="county-income-estimates-title">
+          <h2 id="county-income-estimates-title">County Income Estimates</h2>
+          <img class="demo-shot" src="/img/demos/county-income-estimates.webp" srcset="/img/demos/county-income-estimates.webp 1366w, /img/demos/county-income-estimates@2x.webp 2732w" sizes="(min-width: 1136px) 250px, (min-width: 570px) 45vw, 92vw" width="1366" height="860" alt="The overview page of the County Income Estimates demo. It shows four key figures, for example the typical error that decreases from 4.1% to 3.6%, and the counties with an error of more than 10% that decrease from 294 to 0." decoding="async">
+          <p class="demo-summary">Bayesian small-area estimates of the median household income of each U.S. county, with less error than the ACS.</p>
+          <a class="demo-live" href="https://quantdt.github.io/bayesian-estimation/" target="_blank" rel="noopener">Open live demo<span class="visually-hidden">: County Income Estimates (opens in a new tab)</span><svg class="ext" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+          <dl class="cap-codes">
+            <div><dt>NAICS</dt><dd><span class="chip">541690</span><span class="chip">541720</span></dd></div>
+            <div><dt>PSC</dt><dd><span class="chip teal">B524</span><span class="chip teal">R405</span></dd></div>
+          </dl>
+          <button type="button" class="demo-open" commandfor="county-income-estimates-dialog" command="show-modal" aria-haspopup="dialog">View details<span class="visually-hidden"> for County Income Estimates</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></button>
+
+          <dialog class="demo-dialog" id="county-income-estimates-dialog" aria-labelledby="county-income-estimates-dialog-title" closedby="any">
+            <div class="demo-dialog-head">
+              <h2 id="county-income-estimates-dialog-title">County Income Estimates</h2>
+              <button type="button" class="dialog-close" commandfor="county-income-estimates-dialog" command="close">Close<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+            </div>
+            <div class="demo-dialog-body">
+              <p>In a small county, the ACS estimate of the median household income has a large margin of error. This demo uses two small-area models to make the estimates of all 3,143 counties more precise.</p>
+              <p>The site shows maps of the estimates and of the decrease in the error. It also has a page for each state, and the method with its equations.</p>
+              <dl class="demo-facts">
+                <div><dt>Live demo</dt><dd><a href="https://quantdt.github.io/bayesian-estimation/" target="_blank" rel="noopener">quantdt.github.io/bayesian-estimation<span class="visually-hidden"> (opens in a new tab)</span><svg class="ext" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></dd></div>
+                <div><dt>NAICS codes</dt><dd><ul class="code-titles">
+                  <li><span class="code">541690</span> Other Scientific and Technical Consulting Services</li>
+                  <li><span class="code">541720</span> Research and Development in the Social Sciences and Humanities</li>
+                </ul></dd></div>
+                <div><dt>PSC codes</dt><dd><ul class="code-titles">
+                  <li><span class="code">B524</span> Special Studies/Analysis- Mathematical/Statistical</li>
+                  <li><span class="code">R405</span> Support- Professional: Operations Research/Quantitative Analysis</li>
+                </ul></dd></div>
+                <div><dt>Results</dt><dd>For the ACS 2020–2024, the typical error (CV) decreases from 4.1% to 3.6%. The number of counties with an error of more than 10% decreases from 294 to 0. In the 736 counties with fewer than 10,000 people, the median difference from the Census Bureau&rsquo;s own model estimates (SAIPE) decreases from 6.5% to 3.9%. An annual job loads the data and fits the models again, and no page calls a federal API.</dd></div>
+                <div><dt>Standards</dt><dd>Each build does automatic accessibility checks (WCAG 2 AA) with axe and HTML_CodeSniffer. Each chart has a text alternative, and the values are in tables. The demo has a documented method, reproducible code, a software bill of materials (SBOM), code.json metadata and a cloud.gov manifest. The documents use ASD-STE100 Simplified Technical English.</dd></div>
+                <div><dt>Data</dt><dd>The Census Bureau American Community Survey 5-Year (ACS) and SAIPE, and the IRS Statistics of Income county data. The BLS Local Area Unemployment Statistics (LAUS) and Quarterly Census of Employment and Wages (QCEW), and Census Bureau boundary files.</dd></div>
+                <div><dt>Technology</dt><dd>R with sae (Fay-Herriot model), and brms with Stan (hierarchical Bayes model). Python and pandas for the data load. Quarto, GitHub Actions and GitHub Pages.</dd></div>
+              </dl>
+              <p class="demo-note">Built by Quantitative Data Technologies (QDT) with public Census Bureau, BLS and IRS data. Not affiliated with or endorsed by the U.S. Census Bureau, the U.S. Bureau of Labor Statistics or the Internal Revenue Service.</p>
+            </div>
+          </dialog>
+        </article>
+      </li>
+      <li class="demo-item">
         <article class="demo-card" id="virginia-streamflow-and-drought" aria-labelledby="virginia-streamflow-and-drought-title">
           <h2 id="virginia-streamflow-and-drought-title">Virginia Streamflow and Drought</h2>
           <img class="demo-shot" src="/img/demos/virginia-streamflow-and-drought.webp" srcset="/img/demos/virginia-streamflow-and-drought.webp 1366w, /img/demos/virginia-streamflow-and-drought@2x.webp 2732w" sizes="(min-width: 1136px) 250px, (min-width: 570px) 45vw, 92vw" width="1366" height="860" alt="The overview page of the Virginia Streamflow and Drought demo. It shows four key figures, a map of Virginia with 152 stream gages, and a list of the gages with the lowest 7-day flows." decoding="async">
