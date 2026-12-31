@@ -222,7 +222,7 @@
         <article class="demo-card" id="virginia-streamflow-and-drought" aria-labelledby="virginia-streamflow-and-drought-title">
           <h2 id="virginia-streamflow-and-drought-title">Virginia Streamflow and Drought</h2>
           <img class="demo-shot" src="/img/demos/virginia-streamflow-and-drought.webp" srcset="/img/demos/virginia-streamflow-and-drought.webp 1366w, /img/demos/virginia-streamflow-and-drought@2x.webp 2732w" sizes="(min-width: 1136px) 250px, (min-width: 570px) 45vw, 92vw" width="1366" height="860" alt="The overview page of the Virginia Streamflow and Drought demo. It shows four key figures, a map of Virginia with 152 stream gages, and a list of the gages with the lowest 7-day flows." decoding="async">
-          <p class="demo-summary">The drought status of 152 USGS stream gages in Virginia, each day, with the USGS method.</p>
+          <p class="demo-summary">The drought status of 152 USGS stream gages in Virginia, with the USGS method, updated each week.</p>
           <a class="demo-live" href="https://quantdt.github.io/hydrology/" target="_blank" rel="noopener">Open live demo<span class="visually-hidden">: Virginia Streamflow and Drought (opens in a new tab)</span><svg class="ext" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
           <dl class="cap-codes">
             <div><dt>NAICS</dt><dd><span class="chip">541715</span><span class="chip">541690</span></dd></div>
@@ -236,7 +236,7 @@
               <button type="button" class="dialog-close" commandfor="virginia-streamflow-and-drought-dialog" command="close">Close<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
             </div>
             <div class="demo-dialog-body">
-              <p>Water managers need the drought status of each stream gage, from a method that they can trust. This demo gives the status of 152 USGS stream gages in Virginia each day, with the USGS method.</p>
+              <p>Water managers need the drought status of each stream gage, from a method that they can trust. This demo gives the status of 152 USGS stream gages in Virginia from their daily values, with the USGS method.</p>
               <p>The site shows a map of the gages, two charts for each gage, and an R Shiny explorer that runs in the browser.</p>
               <dl class="demo-facts">
                 <div><dt>Live demo</dt><dd><a href="https://quantdt.github.io/hydrology/" target="_blank" rel="noopener">quantdt.github.io/hydrology<span class="visually-hidden"> (opens in a new tab)</span><svg class="ext" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></dd></div>
@@ -247,7 +247,7 @@
                 <div><dt>PSC codes</dt><dd><ul class="code-titles">
                   <li><span class="code">R425</span> Support- Professional: Engineering/Technical</li>
                 </ul></dd></div>
-                <div><dt>Results</dt><dd>QDT calculated the percentiles from 4.3 million daily values with hyswap, the USGS package for this work. QDT compared 386,862 percentile values with the values that USGS publishes. 99.87% are the same, and a written rule explains each other value. No value is different. A nightly job updates the drought status.</dd></div>
+                <div><dt>Results</dt><dd>QDT calculated the percentiles from 4.3 million daily values with hyswap, the USGS package for this work. QDT compared 386,862 percentile values with the values that USGS publishes. 99.87% are the same, and a written rule explains each other value. No value is different. A weekly job updates the drought status.</dd></div>
                 <div><dt>Standards</dt><dd>Each build does automatic accessibility checks (WCAG 2 AA) with axe and HTML_CodeSniffer. A separate check examines the Shiny explorer after R starts in the browser. The demo has a software bill of materials (SBOM), code.json metadata and a cloud.gov manifest. The documents use ASD-STE100 Simplified Technical English.</dd></div>
                 <div><dt>Data</dt><dd>The USGS Water Data APIs (the full daily record of each gage), the USGS Water Data Statistics API (beta), and Census Bureau boundary files.</dd></div>
                 <div><dt>Technology</dt><dd>Python, pandas and hyswap for the analysis. R, htmltools, Shiny, bslib and Shinylive for the site and the explorer. GitHub Actions and GitHub Pages.</dd></div>
